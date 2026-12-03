@@ -87,7 +87,7 @@ select * from emp;
 
 # insert multiple records in emp table
 insert into emp
-values ("kunal",28,23000),("suman",56,50600),("kartik",12,23000);
+values ("kunal",28,23000),("suman",56,50600),("kartik",21,23000);
 
 # when you have limited information
 insert into emp(name,age)
@@ -112,6 +112,7 @@ select * from emp;
 
 # to turn off safe update
 set sql_safe_updates = 0;
+
 
 # update a record in emp table where name is rohan and set age to 13
 
